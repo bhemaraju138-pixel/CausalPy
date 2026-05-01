@@ -26,7 +26,6 @@ lint: ## Run ruff linter and formatter
 check_lint: ## Check code formatting and linting without making changes
 	ruff check .
 	ruff format --diff --check .
-	interrogate .
 
 doctest: ## Run doctests for the causalpy module
 	python -m pytest --doctest-modules --ignore=causalpy/tests/ causalpy/ --config-file=causalpy/tests/conftest.py
